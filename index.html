@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>COSY Lab</title>
+  <meta name="description" content="COSY Lab at UNIST develops redox catalytic materials and devices for sustainable chemical synthesis and environmental remediation.">
+  <!-- 글꼴 (Pretendard) -->
+  <link rel="icon" href="data:,">  <!-- 탭 아이콘 없음 -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="landing">
+
+    <!-- ① 연구실 이름: 여기를 고치면 첫 화면 제목이 바뀝니다 -->
+    <header class="landing-title">
+      <h1>COnversion &amp; SYnthesis (COSY) Lab</h1>
+      <p>하이브리드 에너지촉매 연구실</p>
+    </header>
+
+    <!-- ② 메뉴 칸. 칸을 늘리거나 줄이려면 <li> ... </li> 덩어리를 복사하거나 지우세요 -->
+    <ul class="panels">
+
+      <!-- TEAM -->
+      <li>
+        <a class="panel" href="team.html">
+          <div class="title">
+            <h2 class="name">TEAM</h2>
+          </div>
+          <div class="hover">
+            <h2 class="name">TEAM</h2>
+            <p class="desc">Meet the people behind COSY</p>
+            <span class="more-btn">MORE VIEW</span>
+          </div>
+        </a>
+      </li>
+
+      <!-- PUBLICATION -->
+      <li>
+        <a class="panel" href="publications.html">
+          <div class="title">
+            <h2 class="name">PUBLICATION</h2>
+          </div>
+          <div class="hover">
+            <h2 class="name">PUBLICATION</h2>
+            <p class="desc">Peer-reviewed papers in international journals</p>
+            <span class="more-btn">MORE VIEW</span>
+          </div>
+        </a>
+      </li>
+
+      <!-- NEWS -->
+      <li>
+        <a class="panel" href="news.html">
+          <div class="title">
+            <h2 class="name">NEWS</h2>
+          </div>
+          <div class="hover">
+            <h2 class="name">NEWS</h2>
+            <p class="desc">Lab life, academic activities, and more</p>
+            <span class="more-btn">MORE VIEW</span>
+          </div>
+        </a>
+      </li>
+
+    </ul>
+
+    <!-- ③ 맨 아래 저작권 문구 -->
+    <footer class="landing-footer">
+      Copyright © 2025–<span class="this-year">2026</span> Jinhyun Kim. All rights reserved.<!-- 연도는 자동으로 올해로 바뀝니다 -->
+      <script>document.querySelectorAll(".this-year").forEach(function (e) { e.textContent = new Date().getFullYear(); });</script>
+  </footer>
+  </div>
+</body>
+</html>

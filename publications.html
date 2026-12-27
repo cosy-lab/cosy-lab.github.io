@@ -1,0 +1,615 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PUBLICATION | COSY Lab</title>
+  <link rel="icon" href="data:,">  <!-- 탭 아이콘 없음 -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="sub-page">
+
+  <header class="site-header">
+    <nav class="site-nav">
+      <a href="index.html">HOME</a>
+      <a href="team.html">TEAM</a>
+      <a href="publications.html" class="active">PUBLICATION</a>
+      <a href="news.html">NEWS</a>
+    </nav>
+  </header>
+
+
+  <main class="container">
+    <!-- ===================== 연구 소개 =====================
+         문장은 <p> 안의 글자만 고치면 됩니다. 주제를 늘리거나 줄이려면 <li> ... </li> 덩어리를 복사하거나 지우세요. -->
+    <h2 class="section-title">Research Interests</h2>
+    <div class="research-intro">
+      <p class="lead"><b>COnverting Energy, SYnthesizing the Future.</b>
+        We create metallic and semiconducting catalysts with the aid of machine learning and couple them with biocatalytic machinery
+        for collaborative catalysis — pioneering sustainable chemical synthesis and environmental remediation powered by renewable electricity and sunlight.</p>
+      <!-- 연구 키워드: <li> 한 줄을 복사하거나 지우면 됩니다 -->
+      <ul class="keywords">
+        <li>Metal</li>
+        <li>Semiconductor</li>
+        <li>Biohybrid Materials</li>
+        <li>White Biotechnology</li>
+        <li>Machine Learning</li>
+        <li>CO<sub>2</sub> Capture &amp; Utilization</li>
+        <li>Plastic Valorization</li>
+        <li>Electrocatalysis</li>
+        <li>Photocatalysis</li>
+        <li>Photoelectrocatalysis</li>
+      </ul>
+      <ol class="themes">
+        <li><span>01</span><b>Bio-Abiotic Hybrid Catalysis for CO<sub>2</sub> Valorization</b>
+          <p>Coupling (semi)conducting catalysts with redox-active microorganisms to convert CO<sub>2</sub> into complex, high-value chemicals (e.g., bioplastics, C<sub>2+</sub> fuels) using sunlight and electricity.</p></li>
+        <li><span>02</span><b>Plastic Waste Valorization</b>
+          <p>Engineering metallic and semiconducting nanomaterials that reform plastic wastes into valuable compounds (e.g., aromatics, fuels) through (photo)electrocatalysis and photocatalysis.</p></li>
+        <li><span>03</span><b>AI-Accelerated Materials Discovery</b>
+          <p>Integrating machine learning with high-throughput computational and experimental pipelines to rapidly identify catalysts and semiconductors for (photo)electrochemical energy conversion.</p></li>
+      </ol>
+    </div>
+
+    <!-- 표지 그림. 추가하려면 img/covers 에 그림을 넣고 <figure> 덩어리를 복사하세요 -->
+    <h2 class="section-title" style="margin-top:56px">Journal Cover Arts</h2>
+    <div class="covers">
+      <figure><img src="img/covers/cover1.jpg" alt="Nat. Synth. cover"><figcaption>Nat. Synth. 2022</figcaption></figure>
+      <figure><img src="img/covers/cover2.jpg" alt="Nat. Synth. cover"><figcaption>Nat. Synth. 2022</figcaption></figure>
+      <figure><img src="img/covers/cover3.jpg" alt="Trends Chem. cover"><figcaption>Trends Chem. 2023</figcaption></figure>
+      <figure><img src="img/covers/cover4.jpg" alt="Angew. Chem. Int. Ed. cover"><figcaption>Angew. Chem. Int. Ed. 2018</figcaption></figure>
+      <figure><img src="img/covers/cover5.jpg" alt="ACS Sustain. Chem. Eng. cover"><figcaption>ACS Sustain. Chem. Eng. 2026</figcaption></figure>
+      <figure><img src="img/covers/cover6.jpg" alt="ChemSusChem cover"><figcaption>ChemSusChem 2021</figcaption></figure>
+    </div>
+
+    <h2 class="section-title" style="margin-top:56px">Full List of Publications</h2>
+    <div class="filter">
+      <button class="on" data-filter="all">All (37)</button>
+      <button data-filter="selected">Selected (9)</button>
+      <button data-filter="impact">High Impact (17)</button>
+      <button data-filter="cover">Cover Art (9)</button>
+    </div>
+    <p class="pub-legend">† Equal contribution &nbsp;·&nbsp; * Corresponding author</p>
+
+    <!-- ===================== 논문 추가하는 법 =====================
+         1) <article class="pub" ...> ... </article> 덩어리 하나를 복사해서, 해당 연도 맨 위에 붙여넣습니다.
+         2) 번호(no), 제목, 저자, 저널, DOI 를 바꿉니다.
+         3) 배지: data-tags 에 selected / impact / cover 중 해당하는 것을 띄어쓰기로 적고,
+            <span class="badge ..."> 줄도 맞춰서 넣거나 지웁니다.
+         4) 그림: img/pubs 폴더에 번호.jpg (예: 38.jpg) 로 넣으면 됩니다. 그림이 없으면 <div class="thumb"> 줄을 지우세요.
+         5) 새 연도: <h2 class="year">2027</h2> 한 줄을 추가합니다.
+         - 교수님 이름은 <b>Jinhyun Kim</b> 처럼 감싸면 진하게 보입니다.
+         - 저널명도 <b>Nature Synthesis</b> 처럼 감싸고, 권(호), 쪽, 연도는 그 뒤에 그냥 적습니다. -->
+
+    <h2 class="year">2027</h2>
+    <article class="pub" data-tags="impact">
+      <span class="no">#37</span>
+      <div class="info">
+        <span class="badge impact">HIGH IMPACT</span>
+        <p class="title">Robust photobiocatalysis</p>
+        <p class="authors">###, ###, ###*, <b>Jinhyun Kim</b>*</p>
+        <p class="journal"><b>ACS Publications</b> · In preparation</p>
+        <p class="dates">Online 2027 · Issue 2027</p>
+        <span class="link none">DOI: To be announced</span>
+      </div>
+    </article>
+    <article class="pub" data-tags="impact">
+      <span class="no">#36</span>
+      <div class="info">
+        <span class="badge impact">HIGH IMPACT</span>
+        <p class="title">Photobiocatalysis for environmental remediation</p>
+        <p class="authors">###, ###, <b>Jinhyun Kim</b>†, ###, ...</p>
+        <p class="journal"><b>Wiley</b> · Under review</p>
+        <p class="dates">Online 2027 · Issue 2027</p>
+        <span class="link none">DOI: To be announced</span>
+      </div>
+    </article>
+
+    <h2 class="year">2026</h2>
+    <article class="pub" data-tags="impact">
+      <span class="no">#35</span>
+      <div class="thumb"><img src="img/pubs/35.jpg" alt="" loading="lazy"></div>
+      <div class="info">
+        <span class="badge impact">HIGH IMPACT</span>
+        <p class="title">Reaction: Shifting the paradigm—Embracing lignin complexity as a photocatalyst</p>
+        <p class="authors"><b>Jinhyun Kim</b> and Chan Beum Park*</p>
+        <p class="journal"><b>Chem</b> 12(7), 103131 (2026)</p>
+        <p class="dates">Online July 09, 2026 · Issue July 09, 2026</p>
+        <a class="link" href="https://doi.org/10.1016/j.chempr.2026.103131" target="_blank">DOI: 10.1016/j.chempr.2026.103131</a>
+      </div>
+    </article>
+    <article class="pub" data-tags="selected impact">
+      <span class="no">#34</span>
+      <div class="thumb"><img src="img/pubs/34.jpg" alt="" loading="lazy"></div>
+      <div class="info">
+        <span class="badge selected">SELECTED</span><span class="badge impact">HIGH IMPACT</span>
+        <p class="title">Principles, Materials, and Devices for Solar-to-Chemical Biotransformation</p>
+        <p class="authors"><b>Jinhyun Kim</b>†, Chang Hyun Kim†, Frank Hollmann* and Chan Beum Park*</p>
+        <p class="journal"><b>Chemical Reviews</b> 126(8), 4857-4899 (2026)</p>
+        <p class="dates">Online Apr 07, 2026 · Issue Apr 22, 2026</p>
+        <a class="link" href="https://doi.org/10.1021/acs.chemrev.5c01010" target="_blank">DOI: 10.1021/acs.chemrev.5c01010</a>
+        <ul class="highlights">
+          <li>Featured in UNIST MSE News (Korean) <a href="https://mse.unist.ac.kr/mse/community/news.do?mode=view&amp;articleNo=291401&amp;article.offset=0&amp;articleLimit=9" target="_blank">[Link]</a></li>
+        </ul>
+      </div>
+    </article>
+    <article class="pub" data-tags="cover">
+      <span class="no">#33</span>
+      <div class="thumb"><img src="img/pubs/33.jpg" alt="" loading="lazy"></div>
+      <div class="info">
+        <span class="badge cover">COVER ART</span>
+        <p class="title">Tandem Electrolyzer-Chemostats for Synthesizing Bioplastics from CO2 and H2O</p>
+        <p class="authors"><b>Jinhyun Kim</b>†, Hye-Jin Jo†, Hee-Jeong Cha, Jimin Kim, Han K. D. Le, Peidong Yang* and Douglas S. Clark*</p>
+        <p class="journal"><b>ACS Sustainable Chemistry &amp; Engineering</b> 14(13), 6375-6385 (2026)</p>
+        <p class="dates">Online Mar 13, 2026 · Issue Apr 6, 2026</p>
+        <a class="link" href="https://doi.org/10.1021/acssuschemeng.5c13241" target="_blank">DOI: 10.1021/acssuschemeng.5c13241</a>
+      </div>
+    </article>
+    <article class="pub" data-tags="impact">
+      <span class="no">#32</span>
+      <div class="thumb"><img src="img/pubs/32.jpg" alt="" loading="lazy"></div>
+      <div class="info">
+        <span class="badge impact">HIGH IMPACT</span>
+        <p class="title">Two-stage process and strain engineering for continuous bioconversion of CO2 to butanol</p>
+        <p class="authors">Hye-Jin Jo†, Hee-Jeong Cha†, <b>Jinhyun Kim</b>†, Jeremy David Adams, Peidong Yang* and Douglas S. Clark*</p>
+        <p class="journal"><b>Bioresource Technology</b> 443, 133842 (2026)</p>
+        <p class="dates">Online Dec 24, 2025 · Issue Mar, 2026</p>
+        <a class="link" href="https://doi.org/10.1016/j.biortech.2025.133842" target="_blank">DOI: 10.1016/j.biortech.2025.133842</a>
+        <ul class="highlights">
+          <li>Featured in UNIST News (Korean) <a href="https://news.unist.ac.kr/kor/20260128/" target="_blank">[Link]</a></li>
+          <li>Featured in UNIST News (English) <a href="https://news.unist.ac.kr/unist-and-uc-berkeley-develop-microbial-system-to-convert-co%e2%82%82-into-eco-friendly-butanol/" target="_blank">[Link]</a></li>
+        </ul>
+      </div>
+    </article>
+
+    <h2 class="year">2025</h2>
+    <article class="pub" data-tags="">
+      <span class="no">#31</span>
+      <div class="thumb"><img src="img/pubs/31.jpg" alt="" loading="lazy"></div>
+      <div class="info">
+        
+        <p class="title">Red-Light-Driven Biophotochemical Diode Based on a Microorganism-Silicon Nanowire Interface for Stable and Efficient Bias-Free CO2 Reduction</p>
+        <p class="authors">Wonseok Lee†, Andrew Liu†, Jia-An Lin, Tianle Leng, <b>Jinhyun Kim</b>, Nicole Guo, Jimin Kim, Lihini Jayasinghe, Yu Shan and Peidong Yang*</p>
+        <p class="journal"><b>Nano Letters</b> 25(49), 17129-17137 (2025)</p>
+        <p class="dates">Online Nov 24, 2025 · Issue Dec 10, 2025</p>
+        <a class="link" href="https://doi.org/10.1021/acs.nanolett.5c04698" target="_blank">DOI: 10.1021/acs.nanolett.5c04698</a>
+      </div>
+    </article>
+
+    <h2 class="year">2024</h2>
+    <article class="pub" data-tags="">
+      <span class="no">#30</span>
+      <div class="thumb"><img src="img/pubs/30.jpg" alt="" loading="lazy"></div>
+      <div class="info">
+        
+        <p class="title">Particle on a Rod: Surface-Tethered Catalyst on CdS Nanorods for Enzymatically Active Nicotinamide Cofactor Generation</p>
+        <p class="authors">Lihini Jayasinghe, Jiaxi Wei, <b>Jinhyun Kim</b>, Elizabeth Lineberry and Peidong Yang*</p>
+        <p class="journal"><b>Nano Letters</b> 24(42), 13269-13276 (2024)</p>
+        <p class="dates">Online Oct 14, 2024 · Issue Oct 23, 2024</p>
+        <a class="link" href="https://doi.org/10.1021/acs.nanolett.4c03528" target="_blank">DOI: 10.1021/acs.nanolett.4c03528</a>
+      </div>
+    </article>
+    <article class="pub" data-tags="impact">
+      <span class="no">#29</span>
+      <div class="thumb"><img src="img/pubs/29.jpg" alt="" loading="lazy"></div>
+      <div class="info">
+        <span class="badge impact">HIGH IMPACT</span>
+        <p class="title">A red-light-powered silicon nanowire biophotochemical diode for simultaneous CO2 reduction and glycerol valorization</p>
+        <p class="authors">Jimin Kim†, Jia-An Lin†, <b>Jinhyun Kim</b>, Inwhan Roh, Soohyung Lee and Peidong Yang*</p>
+        <p class="journal"><b>Nature Catalysis</b> 7(9), 977-986 (2024)</p>
+        <p class="dates">Online Jul 30, 2024 · Issue Sep, 2024</p>
+        <a class="link" href="https://doi.org/10.1038/s41929-024-01198-1" target="_blank">DOI: 10.1038/s41929-024-01198-1</a>
+      </div>
+    </article>
+
+    <h2 class="year">2023</h2>
+    <article class="pub" data-tags="selected impact">
+      <span class="no">#28</span>
+      <div class="thumb"><img src="img/pubs/28.jpg" alt="" loading="lazy"></div>
+      <div class="info">
+        <span class="badge selected">SELECTED</span><span class="badge impact">HIGH IMPACT</span>
+        <p class="title">High-Photovoltage Silicon Nanowire for Biological Cofactor Production</p>
+        <p class="authors">Elizabeth Lineberry†, <b>Jinhyun Kim</b>†, Jimin Kim, Inwhan Roh, Jia-An Lin and Peidong Yang*</p>
+        <p class="journal"><b>Journal of the American Chemical Society</b> 145(36), 19508-19512 (2023)</p>
+        <p class="dates">Online Aug 31, 2023 · Issue Sep 13, 2023</p>
+        <a class="link" href="https://doi.org/10.1021/jacs.3c06243" target="_blank">DOI: 10.1021/jacs.3c06243</a>
+      </div>
+    </article>
+    <article class="pub" data-tags="selected impact">
+      <span class="no">#27</span>
+      <div class="thumb"><img src="img/pubs/27.jpg" alt="" loading="lazy"></div>
+      <div class="info">
+        <span class="badge selected">SELECTED</span><span class="badge impact">HIGH IMPACT</span>
+        <p class="title">Photoelectrocatalytic N2 fixation and C-H oxyfunctionalization driven by H2O oxidation</p>
+        <p class="authors">Chang Hyun Kim†, <b>Jinhyun Kim</b>†, Frank Hollmann and Chan Beum Park*</p>
+        <p class="journal"><b>Applied Catalysis B: Environmental</b> 336, 122925 (2023)</p>
+        <p class="dates">Online Jun 02, 2023 · Issue Nov 05, 2023</p>
+        <a class="link" href="https://doi.org/10.1016/j.apcatb.2023.122925" target="_blank">DOI: 10.1016/j.apcatb.2023.122925</a>
+      </div>
+    </article>
+    <article class="pub" data-tags="selected impact">
+      <span class="no">#26</span>
+      <div class="thumb"><img src="img/pubs/26.jpg" alt="" loading="lazy"></div>
+      <div class="info">
+        <span class="badge selected">SELECTED</span><span class="badge impact">HIGH IMPACT</span>
+        <p class="title">Z-Schematic Artificial Leaf Structure for Biosolar Oxyfunctionalization of Hydrocarbons</p>
+        <p class="authors">Chung Hyun Lee†, <b>Jinhyun Kim</b>† and Chan Beum Park*</p>
+        <p class="journal"><b>ACS Energy Letters</b> 8(6), 2513-2521 (2023)</p>
+        <p class="dates">Online May 08, 2023 · Issue Jun 09, 2023</p>
+        <a class="link" href="https://doi.org/10.1021/acsenergylett.3c00587" target="_blank">DOI: 10.1021/acsenergylett.3c00587</a>
+      </div>
+    </article>
+    <article class="pub" data-tags="selected impact cover">
+      <span class="no">#25</span>
+      <div class="thumb"><img src="img/pubs/25.jpg" alt="" loading="lazy"></div>
+      <div class="info">
+        <span class="badge selected">SELECTED</span><span class="badge impact">HIGH IMPACT</span><span class="badge cover">COVER ART</span>
+        <p class="title">Collaborative catalysis for solar biosynthesis</p>
+        <p class="authors"><b>Jinhyun Kim</b> and Chan Beum Park*</p>
+        <p class="journal"><b>Trends in Chemistry</b> 5(2), 133-146 (2023)</p>
+        <p class="dates">Online Dec 05, 2022 · Issue Feb 01, 2023</p>
+        <a class="link" href="https://doi.org/10.1016/j.trechm.2022.11.005" target="_blank">DOI: 10.1016/j.trechm.2022.11.005</a>
+      </div>
+    </article>
+
+    <h2 class="year">2022</h2>
+    <article class="pub" data-tags="">
+      <span class="no">#24</span>
+      <div class="thumb"><img src="img/pubs/24.jpg" alt="" loading="lazy"></div>
+      <div class="info">
+        
+        <p class="title">Artificial photosynthetic biohybrids for CO2 and N2 fixation</p>
+        <p class="authors"><b>Jinhyun Kim</b> and Chan Beum Park*</p>
+        <p class="journal"><b>Chem Catalysis</b> 2(10), 2425-2427 (2022)</p>
+        <p class="dates">Online Oct 20, 2022 · Issue Oct 20, 2023</p>
+        <a class="link" href="https://doi.org/10.1016/j.checat.2022.09.013" target="_blank">DOI: 10.1016/j.checat.2022.09.013</a>
+      </div>
+    </article>
+    <article class="pub" data-tags="">
+      <span class="no">#23</span>
+      <div class="thumb"><img src="img/pubs/23.jpg" alt="" loading="lazy"></div>
+      <div class="info">
+        
+        <p class="title">Light-driven biocatalytic oxidation</p>
+        <p class="authors">Chul-Ho Yun, <b>Jinhyun Kim</b>, Frank Hollmann and Chan Beum Park*</p>
+        <p class="journal"><b>Chemical Science</b> 13(42), 12260-12279 (2022)</p>
+        <p class="dates">Online Sep 30, 2022 · Issue Nov 14, 2022</p>
+        <a class="link" href="https://doi.org/10.1039/D2SC03483B" target="_blank">DOI: 10.1039/D2SC03483B</a>
+      </div>
+    </article>
+    <article class="pub" data-tags="selected impact cover">
+      <span class="no">#22</span>
+      <div class="thumb"><img src="img/pubs/22.jpg" alt="" loading="lazy"></div>
+      <div class="info">
+        <span class="badge selected">SELECTED</span><span class="badge impact">HIGH IMPACT</span><span class="badge cover">COVER ART</span>
+        <p class="title">Photoelectrocatalytic biosynthesis fuelled by microplastics</p>
+        <p class="authors"><b>Jinhyun Kim</b>, Jinha Jang, Thomas Hilberath, Frank Hollmann and Chan Beum Park*</p>
+        <p class="journal"><b>Nature Synthesis</b> 1(10), 776-786 (2022)</p>
+        <p class="dates">Online Sep 12, 2022 · Issue Oct, 2022</p>
+        <a class="link" href="https://doi.org/10.1038/s44160-022-00153-x" target="_blank">DOI: 10.1038/s44160-022-00153-x</a>
+        <ul class="highlights">
+          <li>Highlighted in a Collection of Nature Synthesis (One year of Nature Synthesis) <a href="https://www.nature.com/articles/s44160-022-00237-8" target="_blank">[Link]</a></li>
+          <li>Highlighted in Editorial of Nature Synthesis <a href="https://www.nature.com/articles/s44160-022-00053-0" target="_blank">[Link]</a></li>
+          <li>Highlighted in News &amp; Views of Nature Synthesis <a href="https://www.nature.com/articles/s44160-022-00155-9" target="_blank">[Link]</a></li>
+          <li>Highlighted in a Collection of Nature Chemical Engineering <a href="https://www.nature.com/collections/gcgabfacga" target="_blank">[Link]</a></li>
+          <li>Featured in KAIST News <a href="https://news.kaist.ac.kr/news/html/news/?mode=V&amp;mng_no=24050" target="_blank">[Link]</a></li>
+          <li>Featured in Research Highlight at KAIST Materials Science and Engineering <a href="https://mse.kaist.ac.kr/index.php?document_srl=21620&amp;mid=mse_research_highlight_en" target="_blank">[Link]</a></li>
+          <li>Featured in Top 10 News in Science and Technology of the Year (KOFST) <a href="https://blog.naver.com/kofst_news/222968382862" target="_blank">[Link]</a></li>
+        </ul>
+      </div>
+    </article>
+    <article class="pub" data-tags="">
+      <span class="no">#21</span>
+      <div class="thumb"><img src="img/pubs/21.jpg" alt="" loading="lazy"></div>
+      <div class="info">
+        
+        <p class="title">Natural pollen exine-templated synthesis of photocatalytic metal oxides with high surface area and oxygen vacancies</p>
+        <p class="authors">Jeehoon Shin†, Calvin Andreas Hutomo†, <b>Jinhyun Kim</b>, Jinhyeong Jang and Chan Beum Park*</p>
+        <p class="journal"><b>Applied Surface Science</b> 599, 154064 (2022)</p>
+        <p class="dates">Online Jun 26, 2022 · Issue Oct 15, 2022</p>
+        <a class="link" href="https://doi.org/10.1016/j.apsusc.2022.154064" target="_blank">DOI: 10.1016/j.apsusc.2022.154064</a>
+      </div>
+    </article>
+    <article class="pub" data-tags="selected impact cover">
+      <span class="no">#20</span>
+      <div class="thumb"><img src="img/pubs/20.jpg" alt="" loading="lazy"></div>
+      <div class="info">
+        <span class="badge selected">SELECTED</span><span class="badge impact">HIGH IMPACT</span><span class="badge cover">COVER ART</span>
+        <p class="title">Lignin as a multifunctional photocatalyst for solar-powered biocatalytic oxyfunctionalization of C-H bonds</p>
+        <p class="authors"><b>Jinhyun Kim</b>, Trang Vu Thien Nguyen, Yong Hwan Kim, Frank Hollmann and Chan Beum Park*</p>
+        <p class="journal"><b>Nature Synthesis</b> 1(3), 217-226 (2022)</p>
+        <p class="dates">Online Mar 10, 2022 · Issue Mar, 2022</p>
+        <a class="link" href="https://doi.org/10.1038/s44160-022-00035-2" target="_blank">DOI: 10.1038/s44160-022-00035-2</a>
+        <ul class="highlights">
+          <li>Highlighted in Editorial of Nature Synthesis <a href="https://www.nature.com/articles/s44160-022-00053-0" target="_blank">[Link]</a></li>
+          <li>Highlighted in Green Chemistry of Nature Portfolio <a href="https://www.nature.com/collections/wfqjmxxnxs" target="_blank">[Link]</a></li>
+          <li>Highlighted in News &amp; Views of Nature Synthesis <a href="https://www.nature.com/articles/s44160-022-00029-0" target="_blank">[Link]</a></li>
+          <li>Featured in KAIST News <a href="https://news.kaist.ac.kr/news/html/news/?mode=V&amp;mng_no=19490" target="_blank">[Link]</a></li>
+          <li>Featured in Research Highlight at KAIST Materials Science and Engineering <a href="https://mse.kaist.ac.kr/index.php?document_srl=20827&amp;mid=mse_research_highlight_en" target="_blank">[Link]</a></li>
+        </ul>
+      </div>
+    </article>
+    <article class="pub" data-tags="">
+      <span class="no">#19</span>
+      <div class="thumb"><img src="img/pubs/19.jpg" alt="" loading="lazy"></div>
+      <div class="info">
+        
+        <p class="title">Unbiased Photoelectrode Interfaces for Solar Coupling of Lignin Oxidation with Biocatalytic C=C Bond Hydrogenation</p>
+        <p class="authors"><b>Jinhyun Kim</b>, Yunna Um, Seunghyun Han, Thomas Hilberath, Yong Hwan Kim, Frank Hollmann and Chan Beum Park*</p>
+        <p class="journal"><b>ACS Applied Materials &amp; Interfaces</b> 14(9), 11465-11473 (2022)</p>
+        <p class="dates">Online Feb 23, 2022 · Issue Mar 09, 2022</p>
+        <a class="link" href="https://doi.org/10.1021/acsami.1c24342" target="_blank">DOI: 10.1021/acsami.1c24342</a>
+      </div>
+    </article>
+
+    <h2 class="year">2021</h2>
+    <article class="pub" data-tags="">
+      <span class="no">#18</span>
+      <div class="thumb"><img src="img/pubs/18.jpg" alt="" loading="lazy"></div>
+      <div class="info">
+        
+        <p class="title">Lignin-Induced CaCO3 Vaterite Structure for Biocatalytic Artificial Photosynthesis</p>
+        <p class="authors">Ding Wang, <b>Jinhyun Kim</b> and Chan Beum Park*</p>
+        <p class="journal"><b>ACS Applied Materials &amp; Interfaces</b> 13(49), 58522-58531 (2021)</p>
+        <p class="dates">Online Dec 01, 2021 · Issue Dec 15, 2021</p>
+        <a class="link" href="https://doi.org/10.1021/acsami.1c16661" target="_blank">DOI: 10.1021/acsami.1c16661</a>
+      </div>
+    </article>
+    <article class="pub" data-tags="cover">
+      <span class="no">#17</span>
+      <div class="thumb"><img src="img/pubs/17.jpg" alt="" loading="lazy"></div>
+      <div class="info">
+        <span class="badge cover">COVER ART</span>
+        <p class="title">Solar-Powered Whole-Cell P450 Catalytic Platform for C-Hydroxylation Reactions</p>
+        <p class="authors">Thien-Kim Le†, <b>Jinhyun Kim</b>†, Ngoc Anh Nguyen, Thi Huong Ha Nguyen, Eun-Gene Sun, Su-Min Yee, Hyung-Sik Kang, Soo-Jin Yeom, Chan Beum Park* and Chul-Ho Yun*</p>
+        <p class="journal"><b>ChemSusChem</b> 14(15), 3054-3058 (2021)</p>
+        <p class="dates">Online Jun 18, 2021 · Issue Aug 11, 2021</p>
+        <a class="link" href="https://doi.org/10.1002/cssc.202100944" target="_blank">DOI: 10.1002/cssc.202100944</a>
+        <ul class="highlights">
+          <li>Highlighted as Very Important Paper (VIP)</li>
+          <li>Cover profile: Solar-Powered Whole-Cell P450 Catalytic Platform for C-Hydroxylation Reactions <a href="https://doi.org/10.1002/cssc.202101373" target="_blank">[Link]</a></li>
+        </ul>
+      </div>
+    </article>
+
+    <h2 class="year">2020</h2>
+    <article class="pub" data-tags="">
+      <span class="no">#16</span>
+      <div class="thumb"><img src="img/pubs/16.jpg" alt="" loading="lazy"></div>
+      <div class="info">
+        
+        <p class="title">Lignin-fueled photoelectrochemical platform for light-driven redox biotransformation</p>
+        <p class="authors">Ding Wang†, Sahng Ha Lee†, Seunghyun Han, <b>Jinhyun Kim</b>, Nguyen Vu Thien Trang, Kayoung Kim, Eun-Gyu Choi, Passarut Boonmongkolras, Yang Woo Lee, Byungha Shin, Yong Hwan Kim* and Chan Beum Park*</p>
+        <p class="journal"><b>Green Chemistry</b> 22(15), 5151-5160 (2020)</p>
+        <p class="dates">Online Jul 08, 2020 · Issue Aug 07, 2020</p>
+        <a class="link" href="https://doi.org/10.1039/D0GC01521K" target="_blank">DOI: 10.1039/D0GC01521K</a>
+      </div>
+    </article>
+    <article class="pub" data-tags="impact cover">
+      <span class="no">#15</span>
+      <div class="thumb"><img src="img/pubs/15.jpg" alt="" loading="lazy"></div>
+      <div class="info">
+        <span class="badge impact">HIGH IMPACT</span><span class="badge cover">COVER ART</span>
+        <p class="title">Solar-Assisted eBiorefinery: Photoelectrochemical Pairing of Oxyfunctionalization and Hydrogenation Reactions</p>
+        <p class="authors">Da Som Choi, <b>Jinhyun Kim</b>, Frank Hollmann and Chan Beum Park*</p>
+        <p class="journal"><b>Angewandte Chemie International Edition</b> 59(37), 15886-15890 (2020)</p>
+        <p class="dates">Online Jul 02, 2020 · Issue Sep 07, 2020</p>
+        <a class="link" href="https://doi.org/10.1002/anie.202006893" target="_blank">DOI: 10.1002/anie.202006893</a>
+      </div>
+    </article>
+    <article class="pub" data-tags="cover">
+      <span class="no">#14</span>
+      <div class="thumb"><img src="img/pubs/14.jpg" alt="" loading="lazy"></div>
+      <div class="info">
+        <span class="badge cover">COVER ART</span>
+        <p class="title">Solvent-Free Photobiocatalytic Hydroxylation of Cyclohexane</p>
+        <p class="authors">Markus Hobisch, Morten Martinus Cornelis Harald van Schie, <b>Jinhyun Kim</b>, Kasper Røjkjær Andersen, Miguel Alcalde, Robert Kourist, Chan Beum Park, Frank Hollmann and Selin Kara*</p>
+        <p class="journal"><b>ChemCatChem</b> 12(16), 4009-4013 (2020)</p>
+        <p class="dates">Online Jun 12, 2020 · Issue Aug 21, 2020</p>
+        <a class="link" href="https://doi.org/10.1002/cctc.202000512" target="_blank">DOI: 10.1002/cctc.202000512</a>
+      </div>
+    </article>
+    <article class="pub" data-tags="impact">
+      <span class="no">#13</span>
+      <div class="thumb"><img src="img/pubs/13.jpg" alt="" loading="lazy"></div>
+      <div class="info">
+        <span class="badge impact">HIGH IMPACT</span>
+        <p class="title">Photonic Carbon Dots as an Emerging Nanoagent for Biomedical and Healthcare Applications</p>
+        <p class="authors">You Jung Chung, <b>Jinhyun Kim</b> and Chan Beum Park*</p>
+        <p class="journal"><b>ACS Nano</b> 14(6), 6470-6497 (2020)</p>
+        <p class="dates">Online May 22, 2020 · Issue Jun 23, 2020</p>
+        <a class="link" href="https://doi.org/10.1021/acsnano.0c02114" target="_blank">DOI: 10.1021/acsnano.0c02114</a>
+      </div>
+    </article>
+    <article class="pub" data-tags="">
+      <span class="no">#12</span>
+      <div class="thumb"><img src="img/pubs/12.jpg" alt="" loading="lazy"></div>
+      <div class="info">
+        
+        <p class="title">CO2-Reductive, Copper Oxide-Based Photobiocathode for Z-Scheme Semi-Artificial Leaf Structure</p>
+        <p class="authors">Su Keun Kuk†, Jinha Jang†, <b>Jinhyun Kim</b>†, Youngjun Lee, Young Sin Kim, Bonhyeong Koo, Yang Woo Lee, Jong Wan Ko, Byungha Shin, Jung-Kul Lee and Chan Beum Park*</p>
+        <p class="journal"><b>ChemSusChem</b> 13(11), 2940-2944 (2020)</p>
+        <p class="dates">Online May 08, 2020 · Issue Jun 08, 2020</p>
+        <a class="link" href="https://doi.org/10.1002/cssc.202000459" target="_blank">DOI: 10.1002/cssc.202000459</a>
+      </div>
+    </article>
+    <article class="pub" data-tags="">
+      <span class="no">#11</span>
+      <div class="thumb"><img src="img/pubs/11.jpg" alt="" loading="lazy"></div>
+      <div class="info">
+        
+        <p class="title">Near-Infrared-Active Copper Bismuth Oxide Electrodes for Targeted Dissociation of Alzheimer’s β-Amyloid Aggregates</p>
+        <p class="authors">Yerin Heo†, Kayoung Kim†, <b>Jinhyun Kim</b>, Jinhyeong Jang and Chan Beum Park*</p>
+        <p class="journal"><b>ACS Applied Materials &amp; Interfaces</b> 12(21), 23667-23676 (2020)</p>
+        <p class="dates">Online May 04, 2020 · Issue May 27, 2020</p>
+        <a class="link" href="https://doi.org/10.1021/acsami.0c02349" target="_blank">DOI: 10.1021/acsami.0c02349</a>
+      </div>
+    </article>
+    <article class="pub" data-tags="">
+      <span class="no">#10</span>
+      <div class="thumb"><img src="img/pubs/10.jpg" alt="" loading="lazy"></div>
+      <div class="info">
+        
+        <p class="title">“Waste to Wealth”: Lignin as a Renewable Building Block for Energy Harvesting/Storage and Environmental Remediation</p>
+        <p class="authors">Ding Wang†, Sahng Ha Lee†, <b>Jinhyun Kim</b> and Chan Beum Park*</p>
+        <p class="journal"><b>ChemSusChem</b> 13(11), 2807-2827 (2020)</p>
+        <p class="dates">Online Apr 30, 2020 · Issue Jun 08, 2020</p>
+        <a class="link" href="https://doi.org/10.1002/cssc.202000394" target="_blank">DOI: 10.1002/cssc.202000394</a>
+      </div>
+    </article>
+    <article class="pub" data-tags="">
+      <span class="no">#9</span>
+      <div class="thumb"><img src="img/pubs/09.jpg" alt="" loading="lazy"></div>
+      <div class="info">
+        
+        <p class="title">Robust FeOOH/BiVO4/Cu(In, Ga)Se2 tandem structure for solar-powered biocatalytic CO2 reduction</p>
+        <p class="authors"><b>Jinhyun Kim</b>†, Yang Woo Lee†, Eun-Gyu Choi, Passarut Boonmongkolras, Byoung Wook Jeon, Hojin Lee, Seung Tae Kim, Su Keun Kuk, Yong Hwan Kim, Byungha Shin and Chan Beum Park*</p>
+        <p class="journal"><b>Journal of Materials Chemistry A</b> 8(17), 8496-8502 (2020)</p>
+        <p class="dates">Online Apr 13, 2020 · Issue May 07, 2020</p>
+        <a class="link" href="https://doi.org/10.1039/D0TA02069A" target="_blank">DOI: 10.1039/D0TA02069A</a>
+      </div>
+    </article>
+    <article class="pub" data-tags="cover">
+      <span class="no">#8</span>
+      <div class="thumb"><img src="img/pubs/08.jpg" alt="" loading="lazy"></div>
+      <div class="info">
+        <span class="badge cover">COVER ART</span>
+        <p class="title">Piezobiocatalysis: Ultrasound-Driven Enzymatic Oxyfunctionalization of C-H Bonds</p>
+        <p class="authors">Jaeho Yoon, <b>Jinhyun Kim</b>, Florian Tieves, Wuyuan Zhang, Miguel Alcalde, Frank Hollmann* and Chan Beum Park*</p>
+        <p class="journal"><b>ACS Catalysis</b> 10(9), 5236-5242 (2020)</p>
+        <p class="dates">Online Mar 18, 2020 · Issue May 01, 2020</p>
+        <a class="link" href="https://doi.org/10.1021/acscatal.0c00188" target="_blank">DOI: 10.1021/acscatal.0c00188</a>
+      </div>
+    </article>
+    <article class="pub" data-tags="">
+      <span class="no">#7</span>
+      <div class="thumb"><img src="img/pubs/07.jpg" alt="" loading="lazy"></div>
+      <div class="info">
+        
+        <p class="title">Interference of Solvatochromic Twist in Amyloid Nanostructure for Light-Driven Biocatalysis</p>
+        <p class="authors">Giyeong Son†, <b>Jinhyun Kim</b>† and Chan Beum Park*</p>
+        <p class="journal"><b>ACS Applied Energy Materials</b> 3(1), 1215-1221 (2020)</p>
+        <p class="dates">Online Jan 02, 2020 · Issue Jan 27, 2020</p>
+        <a class="link" href="https://doi.org/10.1021/acsaem.9b02303" target="_blank">DOI: 10.1021/acsaem.9b02303</a>
+      </div>
+    </article>
+
+    <h2 class="year">2019</h2>
+    <article class="pub" data-tags="selected impact">
+      <span class="no">#6</span>
+      <div class="thumb"><img src="img/pubs/06.jpg" alt="" loading="lazy"></div>
+      <div class="info">
+        <span class="badge selected">SELECTED</span><span class="badge impact">HIGH IMPACT</span>
+        <p class="title">Nicotinamide adenine dinucleotide as a photocatalyst</p>
+        <p class="authors"><b>Jinhyun Kim</b>, Sahng Ha Lee, Florian Tieves, Caroline E. Paul, Frank Hollmann and Chan Beum Park*</p>
+        <p class="journal"><b>Science Advances</b> 5(7), eaax0501 (2019)</p>
+        <p class="dates">Online Jul 19, 2019</p>
+        <a class="link" href="https://doi.org/10.1126/sciadv.aax0501" target="_blank">DOI: 10.1126/sciadv.aax0501</a>
+      </div>
+    </article>
+    <article class="pub" data-tags="">
+      <span class="no">#5</span>
+      <div class="thumb"><img src="img/pubs/05.jpg" alt="" loading="lazy"></div>
+      <div class="info">
+        
+        <p class="title">“Tree to Bone”: Lignin/Polycaprolactone Nanofibers for Hydroxyapatite Biomineralization</p>
+        <p class="authors">Ding Wang, Jinhyeong Jang, Kayoung Kim, <b>Jinhyun Kim</b> and Chan Beum Park*</p>
+        <p class="journal"><b>Biomacromolecules</b> 20(7), 2684-2693 (2019)</p>
+        <p class="dates">Online May 22, 2019 · Issue Jul 08, 2019</p>
+        <a class="link" href="https://doi.org/10.1021/acs.biomac.9b00451" target="_blank">DOI: 10.1021/acs.biomac.9b00451</a>
+      </div>
+    </article>
+    <article class="pub" data-tags="">
+      <span class="no">#4</span>
+      <div class="thumb"><img src="img/pubs/04.jpg" alt="" loading="lazy"></div>
+      <div class="info">
+        
+        <p class="title">Shedding light on biocatalysis: photoelectrochemical platforms for solar-driven biotransformation</p>
+        <p class="authors"><b>Jinhyun Kim</b> and Chan Beum Park*</p>
+        <p class="journal"><b>Current Opinion in Chemical Biology</b> 49, 122-129 (2019)</p>
+        <p class="dates">Online Jan 03, 2019</p>
+        <a class="link" href="https://doi.org/10.1016/j.cbpa.2018.12.002" target="_blank">DOI: 10.1016/j.cbpa.2018.12.002</a>
+      </div>
+    </article>
+
+    <h2 class="year">2018</h2>
+    <article class="pub" data-tags="impact">
+      <span class="no">#3</span>
+      <div class="thumb"><img src="img/pubs/03.jpg" alt="" loading="lazy"></div>
+      <div class="info">
+        <span class="badge impact">HIGH IMPACT</span>
+        <p class="title">Unbiased biocatalytic solar-to-chemical conversion by FeOOH/BiVO4/perovskite tandem structure</p>
+        <p class="authors">Yang Woo Lee, Passarut Boonmongkolras, Eun Jin Son, <b>Jinhyun Kim</b>, Sahng Ha Lee, Su Keun Kuk, Jong Wan Ko, Byungha Shin* and Chan Beum Park*</p>
+        <p class="journal"><b>Nature Communications</b> 9, 4208 (2018)</p>
+        <p class="dates">Online Oct 11, 2018</p>
+        <a class="link" href="https://doi.org/10.1038/s41467-018-06687-z" target="_blank">DOI: 10.1038/s41467-018-06687-z</a>
+      </div>
+    </article>
+    <article class="pub" data-tags="selected impact cover">
+      <span class="no">#2</span>
+      <div class="thumb"><img src="img/pubs/02.jpg" alt="" loading="lazy"></div>
+      <div class="info">
+        <span class="badge selected">SELECTED</span><span class="badge impact">HIGH IMPACT</span><span class="badge cover">COVER ART</span>
+        <p class="title">Biocatalytic C=C Bond Reduction through Carbon Nanodot-Sensitized Regeneration of NADH Analogues</p>
+        <p class="authors"><b>Jinhyun Kim</b>, Sahng Ha Lee, Florian Tieves, Da Som Choi, Frank Hollmann, Caroline E. Paul* and Chan Beum Park*</p>
+        <p class="journal"><b>Angewandte Chemie International Edition</b> 57(42), 13825-13828 (2018)</p>
+        <p class="dates">Online Aug 29, 2018 · Issue Sep 10, 2018</p>
+        <a class="link" href="https://doi.org/10.1002/anie.201804409" target="_blank">DOI: 10.1002/anie.201804409</a>
+      </div>
+    </article>
+
+    <h2 class="year">2017</h2>
+    <article class="pub" data-tags="">
+      <span class="no">#1</span>
+      <div class="thumb"><img src="img/pubs/01.jpg" alt="" loading="lazy"></div>
+      <div class="info">
+        
+        <p class="title">Self-Assembled Peptide-Carbon Nitride Hydrogel as a Light-Responsive Scaffold Material</p>
+        <p class="authors">Jong Wan Ko, Woo Seok Choi, <b>Jinhyun Kim</b>, Su Keun Kuk, Sahng Ha Lee and Chan Beum Park*</p>
+        <p class="journal"><b>Biomacromolecules</b> 18(11), 3551-3556 (2017)</p>
+        <p class="dates">Online Aug 21, 2017 · Issue Nov 13, 2017</p>
+        <a class="link" href="https://doi.org/10.1021/acs.biomac.7b00889" target="_blank">DOI: 10.1021/acs.biomac.7b00889</a>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    COnversion &amp; SYnthesis (COSY) Lab · Department of Materials Science and Engineering, UNIST<br>
+    50 UNIST-gil, Eonyang-eup, Ulju-gun, Ulsan 44919, Republic of Korea · jinhyun.kim [at] unist.ac.kr<br>
+    Copyright © 2025–<span class="this-year">2026</span> Jinhyun Kim. All rights reserved.<!-- 연도는 자동으로 올해로 바뀝니다 -->
+    <script>document.querySelectorAll(".this-year").forEach(function (e) { e.textContent = new Date().getFullYear(); });</script>
+  </footer>
+
+  <!-- 걸러보기 버튼 동작 (고칠 필요 없음) -->
+  <script>
+    document.querySelectorAll('.filter button').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        document.querySelectorAll('.filter button').forEach(function (b) { b.classList.remove('on'); });
+        btn.classList.add('on');
+        var f = btn.dataset.filter;
+        document.querySelectorAll('[data-tags]').forEach(function (el) {
+          el.style.display = (f === 'all' || el.dataset.tags.split(' ').indexOf(f) >= 0) ? '' : 'none';
+        });
+        document.querySelectorAll('.year').forEach(function (y) {
+          var n = y.nextElementSibling, any = false;
+          while (n && !n.classList.contains('year')) { if (n.style.display !== 'none') any = true; n = n.nextElementSibling; }
+          y.style.display = any ? '' : 'none';
+        });
+      });
+    });
+  </script>
+
+  <!-- 그림 크게 보기 (고칠 필요 없음) -->
+  <div class="lightbox" id="lightbox"><img alt=""></div>
+  <script>
+    (function () {
+      var box = document.getElementById('lightbox'), big = box.querySelector('img');
+      document.querySelectorAll('.pub .thumb img, .covers img').forEach(function (img) {
+        img.addEventListener('click', function () { big.src = img.src; box.classList.add('on'); });
+      });
+      box.addEventListener('click', function () { box.classList.remove('on'); });
+      document.addEventListener('keydown', function (e) { if (e.key === 'Escape') box.classList.remove('on'); });
+    })();
+  </script>
+</body>
+</html>

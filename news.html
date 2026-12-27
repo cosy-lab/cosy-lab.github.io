@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NEWS | COSY Lab</title>
+  <link rel="icon" href="data:,">  <!-- 탭 아이콘 없음 -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="sub-page">
+
+  <header class="site-header">
+    <nav class="site-nav">
+      <a href="index.html">HOME</a>
+      <a href="team.html">TEAM</a>
+      <a href="publications.html">PUBLICATION</a>
+      <a href="news.html" class="active">NEWS</a>
+    </nav>
+  </header>
+
+
+  <main class="container">
+    <div class="filter">
+      <button class="on" data-filter="all">All</button>
+      <button data-filter="life">Lab Life</button>
+      <button data-filter="event">Academic</button>
+      <button data-filter="member">Welcome</button>
+      <button data-filter="pub">Publication</button>
+    </div>
+
+    <!-- ===================== 소식 추가하는 법 =====================
+         1) <article class="news-card" ...> ... </article> 덩어리를 복사해서 맨 위에 붙여넣습니다 (최신 소식이 위로).
+         2) 사진은 img/news 폴더에 넣고 src 에 파일 이름을 적습니다.
+            사진 번호는 가장 오래된 소식이 news1 이고, 새 소식은 다음 번호를 씁니다. (현재 마지막: news23 → 다음은 news24.jpg)
+         3) 분류: data-tags 값과 태그 글자를 아래 짝에 맞춰 적습니다.
+            life → Lab Life,  event → Academic,  member → Welcome,  pub → Publication -->
+    <div class="news-grid">
+
+      <article class="news-card" data-tags="event">
+        <div class="thumb"><img src="img/news/news23.jpg" alt="" loading="lazy"></div>
+        <div class="body">
+          <div class="meta"><span class="tag">Academic</span><span>Oct 29, 2026</span></div>
+          <p>Sharing our research and exchanging ideas</p>
+        </div>
+      </article>
+
+      <article class="news-card" data-tags="life">
+        <div class="thumb"><img src="img/news/news22.jpg" alt="" loading="lazy"></div>
+        <div class="body">
+          <div class="meta"><span class="tag">Lab Life</span><span>Oct 05, 2026</span></div>
+          <p>Going Hiking for a birthday party 🚶‍♀️</p>
+        </div>
+      </article>
+
+      <article class="news-card" data-tags="event">
+        <div class="thumb"><img src="img/news/news21.jpg" alt="" loading="lazy"></div>
+        <div class="body">
+          <div class="meta"><span class="tag">Academic</span><span>Sep 29, 2026</span></div>
+          <p>Catch Eunwoo sharing how he balances studies, research, and a startup at the Kakao AI Summit 👏</p>
+        </div>
+      </article>
+
+      <article class="news-card" data-tags="event">
+        <div class="thumb"><img src="img/news/news20.jpg" alt="" loading="lazy"></div>
+        <div class="body">
+          <div class="meta"><span class="tag">Academic</span><span>Sep 09, 2026</span></div>
+          <p>Honored to welcome my postdoc mentor, Prof. Peidong Yang, to UNIST Symposium.</p>
+        </div>
+      </article>
+
+      <article class="news-card" data-tags="member">
+        <div class="thumb"><img src="img/news/news19.jpg" alt="" loading="lazy"></div>
+        <div class="body">
+          <div class="meta"><span class="tag">Welcome</span><span>Aug 31, 2026</span></div>
+          <p>Hwangwon officially joined our lab. Welcome! (՞𓏼ᐢ ᵕ ᐢ𓏼՞)</p>
+        </div>
+      </article>
+
+      <article class="news-card" data-tags="event">
+        <div class="thumb"><img src="img/news/news18.jpg" alt="" loading="lazy"></div>
+        <div class="body">
+          <div class="meta"><span class="tag">Academic</span><span>Aug 23, 2026</span></div>
+          <p>Excited to co-chair the upcoming <a href="https://sites.google.com/view/unisteche/home" target="_blank">UNIST Pioneer Symposium</a>! We’re welcoming world-class professors for amazing talks and global networking.</p>
+        </div>
+      </article>
+
+      <article class="news-card" data-tags="life">
+        <div class="thumb"><img src="img/news/news17.jpg" alt="" loading="lazy"></div>
+        <div class="body">
+          <div class="meta"><span class="tag">Lab Life</span><span>Aug 21, 2026</span></div>
+          <p>Four thumbs up 👍</p>
+        </div>
+      </article>
+
+      <article class="news-card" data-tags="event">
+        <div class="thumb"><img src="img/news/news16.jpg" alt="" loading="lazy"></div>
+        <div class="body">
+          <div class="meta"><span class="tag">Academic</span><span>Aug 21, 2026</span></div>
+          <p>Dr. Noh presented our latest work on perovskite devices at the InnoCORE Workshop.</p>
+        </div>
+      </article>
+
+      <article class="news-card" data-tags="life">
+        <div class="thumb"><img src="img/news/news15.jpg" alt="" loading="lazy"></div>
+        <div class="body">
+          <div class="meta"><span class="tag">Lab Life</span><span>Aug 06, 2026</span></div>
+          <p>Good vibes only outside the lab</p>
+        </div>
+      </article>
+
+      <article class="news-card" data-tags="event">
+        <div class="thumb"><img src="img/news/news14.jpg" alt="" loading="lazy"></div>
+        <div class="body">
+          <div class="meta"><span class="tag">Academic</span><span>Jul 31, 2026</span></div>
+          <p>Great time at the ACS Publications Forum!</p>
+        </div>
+      </article>
+
+      <article class="news-card" data-tags="life">
+        <div class="thumb"><img src="img/news/news13.jpg" alt="" loading="lazy"></div>
+        <div class="body">
+          <div class="meta"><span class="tag">Lab Life</span><span>Jul 23, 2026</span></div>
+          <p>Lab coats off, game faces on at MSE sports day</p>
+        </div>
+      </article>
+
+      <article class="news-card" data-tags="event">
+        <div class="thumb"><img src="img/news/news12.jpg" alt="" loading="lazy"></div>
+        <div class="body">
+          <div class="meta"><span class="tag">Academic</span><span>Jul 20, 2026</span></div>
+          <p>Had an amazing time exchanging ideas and building networks with brilliant minds from Westlake University.</p>
+        </div>
+      </article>
+
+      <article class="news-card" data-tags="pub">
+        <div class="thumb"><img src="img/news/news11.jpg" alt="" loading="lazy"></div>
+        <div class="body">
+          <div class="meta"><span class="tag">Publication</span><span>Jul 09, 2026</span></div>
+          <p>Our opinion article in Chem (Impact factor: 19.1) highlights the emerging role of lignin as a photocatalyst in chemical synthesis.</p>
+        </div>
+      </article>
+
+      <article class="news-card" data-tags="life">
+        <div class="thumb"><img src="img/news/news10.jpg" alt="" loading="lazy"></div>
+        <div class="body">
+          <div class="meta"><span class="tag">Lab Life</span><span>June 04, 2026</span></div>
+          <p>Happy Birthday 🎉</p>
+        </div>
+      </article>
+
+      <article class="news-card" data-tags="life">
+        <div class="thumb"><img src="img/news/news9.jpg" alt="" loading="lazy"></div>
+        <div class="body">
+          <div class="meta"><span class="tag">Lab Life</span><span>May 13, 2026</span></div>
+          <p>Enjoying the UNIST festival together 🥳</p>
+        </div>
+      </article>
+
+      <article class="news-card" data-tags="pub">
+        <div class="thumb"><img src="img/news/news8.jpg" alt="" loading="lazy"></div>
+        <div class="body">
+          <div class="meta"><span class="tag">Publication</span><span>Apr 23, 2026</span></div>
+          <p>Our review paper (Chemical Reviews, Impact factor: 64.2) has been highlighted in UNIST MSE News.</p>
+        </div>
+      </article>
+
+      <article class="news-card" data-tags="pub">
+        <div class="thumb"><img src="img/news/news7.jpg" alt="" loading="lazy"></div>
+        <div class="body">
+          <div class="meta"><span class="tag">Publication</span><span>Apr 08, 2026</span></div>
+          <p>Our review paper (Chemical Reviews, Impact factor: 64.2) introduces a comprehensive framework for biohybrid photo(electro)catalysis for fuel and chemical production under sunlight.</p>
+        </div>
+      </article>
+
+      <article class="news-card" data-tags="life">
+        <div class="thumb"><img src="img/news/news6.jpg" alt="" loading="lazy"></div>
+        <div class="body">
+          <div class="meta"><span class="tag">Lab Life</span><span>Mar 31, 2026</span></div>
+          <p>Smile! You're in COSY 📸</p>
+        </div>
+      </article>
+
+      <article class="news-card" data-tags="pub">
+        <div class="thumb"><img src="img/news/news5.jpg" alt="" loading="lazy"></div>
+        <div class="body">
+          <div class="meta"><span class="tag">Publication</span><span>Mar 12, 2026</span></div>
+          <p>In collaboration with Prof. Peidong Yang and Prof. Douglas Clark, we present a tandem electrolyzer-bioreactor platform for CO2-to-PHB conversion powered by renewable energy.</p>
+        </div>
+      </article>
+
+      <article class="news-card" data-tags="event">
+        <div class="thumb"><img src="img/news/news4.jpg" alt="" loading="lazy"></div>
+        <div class="body">
+          <div class="meta"><span class="tag">Academic</span><span>Mar 05, 2026</span></div>
+          <p>Our undergraduate team was selected to participate in the Undergraduate Interdisciplinary Research Project.</p>
+        </div>
+      </article>
+
+      <article class="news-card" data-tags="member">
+        <div class="thumb"><img src="img/news/news3.jpg" alt="" loading="lazy"></div>
+        <div class="body">
+          <div class="meta"><span class="tag">Welcome</span><span>Mar 02, 2026</span></div>
+          <p>Tae-Ung Park, Seungyun Lee, Yujin Sung, and Jieun Lee officially joined our lab. Welcome! (ღ•͈ᴗ•͈ღ)</p>
+        </div>
+      </article>
+
+      <article class="news-card" data-tags="pub">
+        <div class="thumb"><img src="img/news/news2.jpg" alt="" loading="lazy"></div>
+        <div class="body">
+          <div class="meta"><span class="tag">Publication</span><span>Dec 24, 2025</span></div>
+          <p>In collaboration with Prof. Peidong Yang and Prof. Douglas Clark, we present tandem chemostats for CO2-to-butanol conversion.</p>
+        </div>
+      </article>
+
+      <article class="news-card" data-tags="member">
+        <div class="thumb"><img src="img/news/news1.jpg" alt="" loading="lazy"></div>
+        <div class="body">
+          <div class="meta"><span class="tag">Welcome</span><span>Dec 16, 2025</span></div>
+          <p>Dr. Siyun Noh joined our lab. Welcome! (*⌒∇⌒*)</p>
+        </div>
+      </article>
+
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    COnversion &amp; SYnthesis (COSY) Lab · Department of Materials Science and Engineering, UNIST<br>
+    50 UNIST-gil, Eonyang-eup, Ulju-gun, Ulsan 44919, Republic of Korea · jinhyun.kim [at] unist.ac.kr<br>
+    Copyright © 2025–<span class="this-year">2026</span> Jinhyun Kim. All rights reserved.<!-- 연도는 자동으로 올해로 바뀝니다 -->
+    <script>document.querySelectorAll(".this-year").forEach(function (e) { e.textContent = new Date().getFullYear(); });</script>
+  </footer>
+
+  <!-- 걸러보기 버튼 동작 (고칠 필요 없음) -->
+  <script>
+    document.querySelectorAll('.filter button').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        document.querySelectorAll('.filter button').forEach(function (b) { b.classList.remove('on'); });
+        btn.classList.add('on');
+        var f = btn.dataset.filter;
+        document.querySelectorAll('[data-tags]').forEach(function (el) {
+          el.style.display = (f === 'all' || el.dataset.tags.split(' ').indexOf(f) >= 0) ? '' : 'none';
+        });
+        document.querySelectorAll('.year').forEach(function (y) {
+          var n = y.nextElementSibling, any = false;
+          while (n && !n.classList.contains('year')) { if (n.style.display !== 'none') any = true; n = n.nextElementSibling; }
+          y.style.display = any ? '' : 'none';
+        });
+      });
+    });
+  </script>
+
+  <!-- 사진 뒤 흐린 배경 + 사진 크게 보기 (고칠 필요 없음) -->
+  <div class="lightbox" id="lightbox"><img alt=""></div>
+  <script>
+    (function () {
+      var box = document.getElementById('lightbox'), big = box.querySelector('img');
+      document.querySelectorAll('.news-card .thumb img').forEach(function (img) {
+        img.parentNode.style.backgroundImage = 'url("' + img.getAttribute('src') + '")';
+        img.addEventListener('click', function () { big.src = img.src; box.classList.add('on'); });
+      });
+      box.addEventListener('click', function () { box.classList.remove('on'); });
+      document.addEventListener('keydown', function (e) { if (e.key === 'Escape') box.classList.remove('on'); });
+    })();
+  </script>
+</body>
+</html>
