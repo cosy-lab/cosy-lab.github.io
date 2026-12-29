@@ -330,7 +330,7 @@ body.sub-page main { animation: page-in 0.35s ease-out both; }
   .landing { background-image: linear-gradient(rgba(0, 0, 0, 0.18), rgba(0, 0, 0, 0.18)), url(../img/background/bg_small.jpg); background-attachment: scroll; }
   /* 글자 크기: 창 폭에 비례 (최소값, 창 폭의 몇 %, 최대값) */
   .landing-title { min-height: 0; padding: 18px 16px; }
-  .landing-title h1 { font-size: clamp(30px, 5vw, 45px); line-height: 1.2; }
+  .landing-title h1 { font-size: clamp(33px, 5vw, 45px); line-height: 1.2; }
   .landing-title p  { font-size: clamp(16px, 2.5vw, 22px); letter-spacing: 1px; }
 
   /* 메뉴 칸을 세로로 쌓기 */
