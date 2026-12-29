@@ -334,8 +334,9 @@ body.sub-page main { animation: page-in 0.35s ease-out both; }
 
   /* 메뉴 칸을 세로로 쌓기 */
   .panels { flex-direction: column; }
-  .panels > li { border-right: none; border-bottom: 1px solid rgba(255, 255, 255, 0.4); }
-  .panel { min-height: 0; height: auto; padding: 44px 20px; }
+  .panels > li { border-right: none; border-bottom: 1px solid rgba(255, 255, 255, 0.4); display: flex; }
+  /* 칸이 늘어나도 글자가 칸의 세로 가운데에 오도록 */
+  .panel { min-height: 0; height: auto; padding: 44px 20px; width: 100%; display: flex; flex-direction: column; justify-content: center; }
   .panel .title { position: static; transform: none; padding: 0; }
   .panel .hover, .plus { display: none; }
   .panel .name { font-size: 36px; }
