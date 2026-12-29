@@ -328,9 +328,10 @@ body.sub-page main { animation: page-in 0.35s ease-out both; }
 @media (max-width: 900px) {
   body.sub-page::before { background-image: url(../img/background/bg_small.jpg); height: 320px; }
   .landing { background-image: linear-gradient(rgba(0, 0, 0, 0.18), rgba(0, 0, 0, 0.18)), url(../img/background/bg_small.jpg); background-attachment: scroll; }
+  /* 글자 크기: 창 폭에 비례 (최소값, 창 폭의 몇 %, 최대값) */
   .landing-title { min-height: 0; padding: 18px 16px; }
-  .landing-title h1 { font-size: 30px; line-height: 1.2; }
-  .landing-title p  { font-size: 16px; letter-spacing: 1px; }
+  .landing-title h1 { font-size: clamp(30px, 5vw, 45px); line-height: 1.2; }
+  .landing-title p  { font-size: clamp(16px, 2.5vw, 22px); letter-spacing: 1px; }
 
   /* 메뉴 칸을 세로로 쌓기 */
   .panels { flex-direction: column; }
@@ -339,7 +340,7 @@ body.sub-page main { animation: page-in 0.35s ease-out both; }
   .panel { min-height: 0; height: auto; padding: 44px 20px; width: 100%; display: flex; flex-direction: column; justify-content: center; }
   .panel .title { position: static; transform: none; padding: 0; }
   .panel .hover, .plus { display: none; }
-  .panel .name { font-size: 36px; }
+  .panel .name { font-size: clamp(36px, 6.3vw, 50px); }
   .landing-footer { font-size: 12px; }
 
   .site-header { padding: 0 18px; height: 60px; }
