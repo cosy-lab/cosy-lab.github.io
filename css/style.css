@@ -108,11 +108,11 @@ img { max-width: 100%; display: block; }
 }
 .more-btn::after { content: " +"; }
 
-/* 마우스를 올렸을 때 */
-@media (hover: hover) and (pointer: fine) { .panel:hover, .panel:focus-visible { background: rgba(0, 0, 0, 0.45); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); } }
-@media (hover: hover) and (pointer: fine) { .panel:hover .title, .panel:focus-visible .title { opacity: 0; visibility: hidden; transition: 0s; top: 40%; } }
-@media (hover: hover) and (pointer: fine) { .panel:hover .hover, .panel:focus-visible .hover { opacity: 1; visibility: visible; transition: 0.4s 0.15s; top: 50%; } }
-@media (hover: hover) and (pointer: fine) { .panel .more-btn:hover { background: #fff; color: var(--point-text); font-weight: 700; } }
+/* 마우스를 올렸을 때 (메뉴 칸 효과는 넓은 화면에서만) */
+@media (hover: hover) and (pointer: fine) and (min-width: 901px) { .panel:hover, .panel:focus-visible { background: rgba(0, 0, 0, 0.45); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); } }
+@media (hover: hover) and (pointer: fine) and (min-width: 901px) { .panel:hover .title, .panel:focus-visible .title { opacity: 0; visibility: hidden; transition: 0s; top: 40%; } }
+@media (hover: hover) and (pointer: fine) and (min-width: 901px) { .panel:hover .hover, .panel:focus-visible .hover { opacity: 1; visibility: visible; transition: 0.4s 0.15s; top: 50%; } }
+@media (hover: hover) and (pointer: fine) and (min-width: 901px) { .panel .more-btn:hover { background: #fff; color: var(--point-text); font-weight: 700; } }
 
 /* 첫 화면 아래 저작권 줄 */
 .landing-footer {
