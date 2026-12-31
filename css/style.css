@@ -369,3 +369,9 @@ body.sub-page main { animation: page-in 0.35s ease-out both; }
   .news-grid { grid-template-columns: 1fr; }
 
 }
+
+/* 교수 소개: 멘사 표시, 이력 펼치기 버튼 */
+.pi-note { display: inline-block; margin-top: 12px; font-size: 13px; font-weight: 700; padding: 6px 14px; border-radius: 20px; background: var(--point-light); color: var(--point-text); }
+.cv-more-btn { display: block; margin: 28px auto 0; padding: 10px 26px; border-radius: 24px; border: 1px solid var(--navy); background: #fff; color: var(--navy); font: inherit; font-size: 14px; font-weight: 700; cursor: pointer; }
+@media (hover: hover) and (pointer: fine) { .cv-more-btn:hover { background: var(--navy); color: #fff; } }
+.cv-more[hidden] { display: none; }
