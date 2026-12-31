@@ -27,15 +27,24 @@
       <button data-filter="event">Academic</button>
       <button data-filter="member">Welcome</button>
       <button data-filter="pub">Publication</button>
+      <button data-filter="award">Award</button>
     </div>
 
     <!-- ===================== 소식 추가하는 법 =====================
          1) <article class="news-card" ...> ... </article> 덩어리를 복사해서 맨 위에 붙여넣습니다 (최신 소식이 위로).
          2) 사진은 img/news 폴더에 넣고 src 에 파일 이름을 적습니다.
-            사진 번호는 가장 오래된 소식이 news1 이고, 새 소식은 다음 번호를 씁니다. (현재 마지막: news23 → 다음은 news24.jpg)
+            사진 번호는 가장 오래된 소식이 news1 이고, 새 소식은 다음 번호를 씁니다. (현재 마지막: news24 → 다음은 news25.jpg)
          3) 분류: data-tags 값과 태그 글자를 아래 짝에 맞춰 적습니다.
-            life → Lab Life,  event → Academic,  member → Welcome,  pub → Publication -->
+            life → Lab Life,  event → Academic,  member → Welcome,  pub → Publication,  award → Award -->
     <div class="news-grid">
+
+      <article class="news-card" data-tags="award">
+        <div class="thumb"><img src="img/news/news24.jpg" alt="" loading="lazy"></div>
+        <div class="body">
+          <div class="meta"><span class="tag">Award</span><span>Dec 30, 2026</span></div>
+          <p>Received the 2026 Excellent Safety Laboratory Award from the Dean of the College of Engineering.</p>
+        </div>
+      </article>
 
       <article class="news-card" data-tags="event">
         <div class="thumb"><img src="img/news/news23.jpg" alt="" loading="lazy"></div>
