@@ -48,6 +48,7 @@
           <a href="https://www.linkedin.com/in/kimjinhyun/" target="_blank">LinkedIn</a>
           <a href="https://academictree.org/chemistry/tree.php?pid=941791" target="_blank">Academic Tree</a>
         </div>
+        <p class="pi-note">Member of Mensa (American Mensa · Mensa Korea)</p>
       </div>
     </div>
 
@@ -60,14 +61,20 @@
           <li><span class="when">2024 – present</span><span class="what"><b>Joint Professor, UNIST</b><span>Graduate School of Semiconductor Materials and Devices Engineering</span><span>울산과학기술원(UNIST) 반도체 소재·부품 대학원 겸임교수</span></span></li>
           <li><span class="when">2022 – 2024</span><span class="what"><b>Postdoctoral Scholar, UC Berkeley</b><span>Depts. of Chemical and Biomolecular Engineering and Chemistry</span><span>(Co-advisors: Douglas S. Clark and Peidong Yang)</span></span></li>
         </ul>
-
+      </div>
+      <div class="cv">
         <h4>Education</h4>
         <ul>
           <li><span class="when">2018 – 2022</span><span class="what"><b>Ph.D., Materials Science and Engineering, KAIST</b><span>Ranked 1st in total grade point average (Advisor: Chan Beum Park)</span><span>KAIST 신소재공학과 박사 (전체 평점 1위 졸업)</span></span></li>
           <li><span class="when">2016 – 2018</span><span class="what"><b>M.S., Materials Science and Engineering, KAIST</b><span>Ranked 1st in total grade point average (Advisor: Chan Beum Park)</span><span>KAIST 신소재공학과 석사 (전체 평점 1위 졸업)</span></span></li>
           <li><span class="when">2011 – 2016</span><span class="what"><b>B.S., Chemistry, GIST</b><span>Summa Cum Laude; Ranked 1st in total grade point average</span><span>GIST 화학과 학사 (최우등 졸업; 전체 평점 1위)</span></span></li>
         </ul>
+      </div>
+    </div>
 
+    <button class="cv-more-btn" type="button" aria-expanded="false">Show full CV ▾</button>
+    <div class="cv-grid cv-more" hidden>
+      <div class="cv">
         <h4>International Education</h4>
         <ul>
           <li><span class="when">2015</span><span class="what"><b>Chemistry and Chemical Engineering, Caltech</b><span>GIST – Caltech Summer Undergraduate Research</span></span></li>
@@ -84,7 +91,6 @@
           <li><span class="when">2026</span><span class="what"><b>Korean International Semiconductor Conference &amp; Exhibition on Manufacturing Technology</b><span>Technical Committee, Carbon Neutrality (국제반도체제조기술학술대회)</span></span></li>
         </ul>
       </div>
-
       <div class="cv">
         <h4>Honors and Awards</h4>
         <ul>
@@ -110,6 +116,16 @@
         </ul>
       </div>
     </div>
+    <script>
+      (function () {
+        var btn = document.querySelector('.cv-more-btn'), more = document.querySelector('.cv-more');
+        btn.addEventListener('click', function () {
+          var open = more.hidden; more.hidden = !open;
+          btn.textContent = open ? 'Hide full CV ▴' : 'Show full CV ▾';
+          btn.setAttribute('aria-expanded', open);
+        });
+      })();
+    </script>
 
     <!-- ===================== 구성원 =====================
          한 명 추가하기: <div class="member"> ... </div> 덩어리를 통째로 복사해서 알맞은 구역에 붙여넣고 내용만 바꾸세요.
