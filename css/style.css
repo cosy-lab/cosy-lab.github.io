@@ -47,7 +47,7 @@ img { max-width: 100%; display: block; }
 }
 .landing-title h1 { font-size: 45px; line-height: 1.15; font-weight: 700; display: flex; align-items: center; justify-content: center; gap: 12px; }
 .landing-title h1 img { width: 40px; height: 40px; filter: drop-shadow(0 0 6px rgba(0,0,0,0.4)); }
-.landing-title p  { font-size: 22px; font-weight: 700; letter-spacing: 3px; margin-top: 4px; }
+.landing-title p  { font-size: 26px; font-weight: 700; letter-spacing: 3px; margin-top: 4px; }
 
 /* 메뉴 칸 (TEAM / PUBLICATION / NEWS) */
 .panels { flex: 1; display: flex; }
@@ -331,7 +331,7 @@ body.sub-page main { animation: page-in 0.35s ease-out both; }
   /* 글자 크기: 창 폭에 비례 (최소값, 창 폭의 몇 %, 최대값) */
   .landing-title { min-height: 0; padding: 18px 16px; }
   .landing-title h1 { font-size: clamp(33px, 5vw, 45px); line-height: 1.2; }
-  .landing-title p  { font-size: clamp(16px, 2.5vw, 22px); letter-spacing: 1px; }
+  .landing-title p  { font-size: clamp(16px, 3vw, 26px); letter-spacing: 1px; }
 
   /* 메뉴 칸을 세로로 쌓기 */
   .panels { flex-direction: column; }
