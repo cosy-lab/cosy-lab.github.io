@@ -124,6 +124,8 @@
         <p class="position">InnoCORE Postdoc (AI-Space Solar Initiative)</p>
         <!-- VIEW BIO 내용: 각 <ul> 안에 <li> 줄을 추가하세요. 비어 있는 항목은 팝업에 나오지 않습니다. -->
         <div class="bio">
+          <!-- 개인 링크 (VIEW BIO 창의 이름 아래에 버튼으로 나옵니다). 없으면 이 줄을 지우세요. -->
+          <div class="links"><a href="https://sites.google.com/view/siyunnoh" target="_blank" rel="noopener">Personal Website ↗</a></div>
           <h4>Professional Experience</h4>
           <ul>
             <li><b>2025</b>Postdoctoral Research Associate, The Ohio State University (Department of Electrical &amp; Computer Engineering)</li>
@@ -354,7 +356,7 @@
   <div class="bio-modal" id="bio-modal">
     <div class="bio-box" role="dialog" aria-modal="true">
       <button class="bio-close" aria-label="Close">&times;</button>
-      <div class="bio-head"><img alt=""><div><h3></h3><p class="position"></p></div></div>
+      <div class="bio-head"><img alt=""><div><h3></h3><p class="position"></p><div class="bio-links"></div></div></div>
       <div class="bio-body"></div>
     </div>
   </div>
@@ -373,6 +375,7 @@
           box.querySelector('.bio-head img').src = card.querySelector('.photo img').src;
           box.querySelector('.bio-head h3').textContent = card.querySelector('h3').textContent;
           box.querySelector('.bio-head .position').textContent = card.querySelector('.position').textContent;
+          var links = bio.querySelector('.links'); box.querySelector('.bio-links').innerHTML = links ? links.innerHTML : '';
           var body = box.querySelector('.bio-body'); body.innerHTML = '';
           bio.querySelectorAll('h4').forEach(function (h) {
             var list = h.nextElementSibling;
