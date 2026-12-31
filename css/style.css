@@ -230,6 +230,10 @@ body.sub-page main { animation: page-in 0.35s ease-out both; }
 .bio-head img { width: 96px; height: 120px; object-fit: cover; border-radius: 10px; }
 .bio-head h3 { font-size: 22px; font-weight: 800; }
 .bio-head .position { font-size: 14px; font-weight: 600; color: var(--navy); margin-top: 4px; }
+.bio-links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+.bio-links:empty { display: none; }
+.bio-links a { font-size: 13px; font-weight: 700; padding: 5px 12px; border-radius: 20px; border: 1px solid var(--line); color: var(--text); }
+@media (hover: hover) and (pointer: fine) { .bio-links a:hover { border-color: var(--point); color: var(--point-text); } }
 .bio-body h4 { font-size: 15px; font-weight: 800; margin: 22px 0 8px; }
 .bio-body li { display: flex; gap: 14px; font-size: 15px; line-height: 1.55; padding: 4px 0; color: #3f4856; }
 .bio-body li b { flex-shrink: 0; width: 56px; color: var(--navy); }
